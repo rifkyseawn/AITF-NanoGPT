@@ -16,5 +16,10 @@ The pipeline within this repository consists of the following phases:
 2. **Model Training**: Execution of `train_gpt2.py` initiates the supervised pre-training phase, continuously evaluating cross-entropy loss against validation holdouts and zero-shot structural benchmarks like HellaSwag (Zellers et al., 2019).
 3. **Inference Evaluation**: The `play.ipynb` notebook provides a structured framework for empirical evaluation, parameter inspection, and autoregressive text generation protocols mapping discrete categorical probabilities.
 
-## Acknowledgments
-Implemented independently for research portfolio and demonstration of scalable machine learning systems engineering.
+## Acknowledgments & Research Intent
+
+This implementation serves primarily as an academic artifact to demonstrate architectural comprehension and software engineering proficiency in advanced machine learning contexts. Developed as part of the AI Exploration phase for the **AI Talent Factory** program, it illustrates foundational methodologies for building and scaling deep neural architectures. This repository is strictly intended for research, study, and portfolio demonstration.
+
+---
+*Author: Rifky Setiawan | Universitas Gadjah Mada (UGM)*
+
